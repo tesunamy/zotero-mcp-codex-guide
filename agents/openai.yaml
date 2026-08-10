@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero MCP for Codex"
+  short_description: "Configure and verify Zotero MCP in Codex"
+  default_prompt: "Use $zotero-mcp-codex-guide to configure and verify Zotero MCP in Codex."
